@@ -1,0 +1,33 @@
+{
+ "n": 3500,
+ "name": "Exposure Triangle Shoot Planner",
+ "function": "plans a exposure setups session: total time with buffer, frames per setup and shooting pace",
+ "palette": "#facc15",
+ "layout": "dial",
+ "port": 35000,
+ "defaults": [
+  120.0,
+  6.0,
+  10.0,
+  15.0
+ ],
+ "result": [
+  69.0,
+  20.0,
+  9.0,
+  104.35
+ ],
+ "inputs": [
+  "Frames planned",
+  "Setups / scenes",
+  "Minutes per setup",
+  "Buffer (%)"
+ ],
+ "outputs": [
+  "Session minutes (with buffer)",
+  "Frames per setup",
+  "Buffer minutes",
+  "Frames per hour"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"60\" r=\"44\" fill=\"none\" stroke=\"#facc15\" stroke-width=\"8\"/><path d=\"M60 16 L84 52 M104 60 L68 84 M60 104 L36 68 M16 60 L52 36\" stroke=\"#facc15\" stroke-width=\"6\"/></svg>"
+}
